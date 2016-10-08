@@ -7,15 +7,15 @@ You are really welcome if you want to improve, point some mistakes or anything e
 
 ## List of functions
 
-  * [Region access](./api-region.md)
+  * [Region access](api-region)
     * Get all regions
     * Get a region by his ID
     * Search for a region by his name
-  * [Area access](./api-area.md)
+  * [Area access](api-area)
     * Get all areas
     * Get a area by his ID
     * Search for a area by his name
-  * [City access](./api-city.md)
+  * [City access](api-city)
     * findOneByInsee
     * findByPostalCode
     * findByName
