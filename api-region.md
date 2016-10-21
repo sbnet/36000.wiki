@@ -12,7 +12,7 @@ Parameters: none
 
 ## getRegionById
 
-Description: Get all the regions
+Description: Get a region by its id
 
 Type: GET
 
