@@ -5,6 +5,8 @@ This API rely on [Node.js](https://nodejs.org) and [Express](https://expressjs.c
 
 You are really welcome if you want to improve, point some mistakes or anything else, just go to the [Github repository](https://github.com/sbnet/36000) and participate.
 
+Each function of this api returns a json encoded array.
+
 ## List of functions
 
   * [Region access](api-region)
@@ -29,4 +31,9 @@ This api is tested with [Mocha](https://mochajs.org/) and [Chai](http://chaijs.c
 
 ```
 npm install -g mocha
+```
+
+Then simply run 
+```
+npm test
 ```
