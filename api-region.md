@@ -6,7 +6,7 @@ Description: Get all the regions
 
 Type: GET
 
-URL: /regions
+URL: /region
 
 Parameters: none
 
@@ -16,7 +16,7 @@ Description: Get a region by its id
 
 Type: GET
 
-URL: /regions/id/:id
+URL: /region/id/:id
 
 Parameters:
 
