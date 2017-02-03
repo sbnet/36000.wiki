@@ -2,7 +2,34 @@
 
 ## findById
 
+Description: Get a city by its id
+
+Type: GET
+
+URL: /city/id/:id?full
+
+Parameters: 
+
+|name |Type    |Description             |
+|-----|--------|------------------------|
+|id   |Integer |The id of the city to get |
+|full |        |Optionnal, to ruturn a full informations city data
+
 ## findByPostal
+
+Description: Get a city by its postal code
+
+Type: GET
+
+URL: /city/postal/:code?full
+
+Parameters: 
+
+|name   |Type    |Description             |
+|-------|--------|------------------------|
+|postal |Integer |The postal code of the city to get |
+
+Returns an array of cities
 
 ## findByInsee
 
@@ -17,5 +44,9 @@ Parameters:
 |name |Type    |Description             |
 |-----|--------|------------------------|
 |code |Integer |The insee code of the city to get |
+
+## search
+
+## near
 
 
