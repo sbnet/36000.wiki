@@ -1,6 +1,10 @@
 # City
 
-## findOneByInsee
+## findById
+
+## findByPostal
+
+## findByInsee
 
 Description: Get a city by its insee code (official code for french cities)
 
