@@ -13,7 +13,7 @@ Parameters:
 |name |Type    |Description             |
 |-----|--------|------------------------|
 |id   |Integer |The id of the city to get |
-|full |        |Optionnal, to ruturn a full informations city data
+|full |        |Optionnal, to return a full informations city data
 
 ## findByPostal
 
