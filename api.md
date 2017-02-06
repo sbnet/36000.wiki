@@ -1,7 +1,7 @@
 # API Documentation
 
 ## Overview
-This API rely on [Node.js](https://nodejs.org) and [Express](https://expressjs.com). I have done it jut to be more familiar with node and express. I tried to use the best pratices as much as possible.
+This restful API rely on [Node.js](https://nodejs.org) and [Express](https://expressjs.com). I have done it jut to be more familiar with node and express. I tried to use the best pratices as much as possible.
 
 You are really welcome if you want to improve, point some mistakes or anything else, just go to the [Github repository](https://github.com/sbnet/36000) and participate.
 
