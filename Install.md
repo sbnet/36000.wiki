@@ -28,7 +28,7 @@ Then you have to create and configure the configuration files :
 cp app/config/parameters.yml-dist app/config/parameters.yml
 ```
 
-Then add your OpenWeatherMap key to the file : 
+Then add your [OpenWeatherMap](http://openweathermap.org/api) key to the file : 
 
 ```
 sbnet_weather.owm.key: xxxxx-your-key-xxxxx
