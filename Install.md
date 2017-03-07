@@ -16,10 +16,12 @@ Install the symfony part, might take some time because it loads all the data in 
 
 ```
 composer install
-app/console doctrine:database:create
-app/console doctrine:schema:update --force
-app/console doctrine:fixtures:load
-app/console assets:install web
+php bin/console doctrine:database:create
+php bin/console doctrine:schema:update --force
+php bin/console doctrine:fixtures:load
+php bin/console assets:install web
+php bin/console assetic:dump --env=prod
+php bin/console cache:clear --env=prod
 ```
 
 Then you have to create and configure the configuration files : 
@@ -34,3 +36,4 @@ Then add your [OpenWeatherMap](http://openweathermap.org/api) key to the file :
 sbnet_weather.owm.key: xxxxx-your-key-xxxxx
 ```
 
+That should be enough for the symfony application, let see the node.js API server
