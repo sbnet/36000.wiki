@@ -1,5 +1,5 @@
 - [Home](./)  
-- [Installation](install) procedure
+- [Installation procedure](install)
 - [API](api)  
   - [Region](api-region)  
   - [Area](api-area)  
