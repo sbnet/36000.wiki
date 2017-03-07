@@ -10,12 +10,27 @@ To make everything to work correctly you need the minimum version of :
 
 # Installation
 
+First you need to clone this project somewhere on your web server. Of course it must be correctly configured to run a symfony application.
+
+Install the symfony part, might take some time because it loads all the data in the database
+
 ```
-cp app/config/parameters.yml-dist app/config/parameters.yml
-# configure app/config/parameters.yml
 composer install
 app/console doctrine:database:create
 app/console doctrine:schema:update --force
 app/console doctrine:fixtures:load
 app/console assets:install web
 ```
+
+Then you have to create and configure the configuration files : 
+
+```
+cp app/config/parameters.yml-dist app/config/parameters.yml
+```
+
+Then add your OpenWeatherMap key to the file : 
+
+```
+sbnet_weather.owm.key: xxxxx-your-key-xxxxx
+```
+
