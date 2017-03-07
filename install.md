@@ -1,3 +1,13 @@
+# Requirements
+
+To make everything to work correctly you need the minimum version of : 
+
+- PHP 5.5.9
+- Symfony 3.1
+- Composer
+- node.js
+- mySQL
+
 # Installation
 
 ```
