@@ -37,3 +37,19 @@ sbnet_weather.owm.key: xxxxx-your-key-xxxxx
 ```
 
 That should be enough for the symfony application, let see the node.js API server
+
+Go in the api directory then : 
+
+```
+npm install
+```
+
+You just have to configure some files _apiConfig.js_ and _mysqlConfig.js_
+
+You also need to run the service 
+
+```
+npm start
+```
+
+You might use something to manage the service running, I use [PM2](http://pm2.keymetrics.io/) and it does the job quite well.
